@@ -787,8 +787,8 @@
 |[https://uc-4.com/e-book/academic/italian-automobile.html イタリアの自動車メーカー創業の歴史一元化]
 |291円
 |-
-|[https://uc-4.com/e-book/academic/sakichi.html トヨタ自動車の原点・豊田佐吉一元化]
-|351円
+|[https://uc-4.com/e-book/academic/belief.html 高峰譲吉の助言から生まれた豊田佐吉の信念一元化]
+|381円
 |-
 |[https://uc-4.com/e-book/academic/3s.html 正力松太郎は3S政策の一環でプロ野球を作った一元化]
 |324円
